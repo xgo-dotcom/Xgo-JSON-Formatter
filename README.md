@@ -2,7 +2,7 @@
 
 Format, minify, validate and explore JSON — entirely on your own device.
 
-**Suggested price: US$19** · Local preview build, not yet published for sale.
+**Subscription: A$20/month · Local preview build, not yet published for sale.
 
 ## What it does
 
@@ -49,3 +49,12 @@ moelzy merges. See `CONTRIBUTING.md`.
 ## Style + picture guide
 - Big transparent 3D realistic icon (`icon.webp`, AI-generated illustration) behind the title writing, spacey 3D icon buttons, smaller clearer font.
 - Labelled SVG picture diagram in Guide/Help: Paste JSON → Format it → Fix errors → Copy result.
+
+## 👑 Subscribe — A$20/month (Stripe or PayPal, subscription only)
+
+- **Subscribe with Stripe — A$20/month:** live now — [subscribe safely on Stripe](https://buy.stripe.com/7sY14nbvdgUp8IebJM33W00) (pay only on Stripe checkout).
+- **Subscribe with PayPal — A$20/month:** checkout being set up by the owner (not live yet, no payment taken here).
+- Subscription only — no one-off purchase. Software package + app included; cancel any time with Stripe (or PayPal once live).
+- Pay only on Stripe or PayPal checkout — never by bank transfer, gift card or code. No card details are entered in this app.
+- PayPal subscription checkout is still being set up by the owner; the Stripe link above is the live checkout. Owner bank/tax setup stays inside Stripe/PayPal only — never in chat or this repo.
+

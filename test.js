@@ -27,11 +27,11 @@ check("LICENSE Joel Garland/Xgo", /Joel Garland \/ Xgo/.test(license));
 check("CONTRIBUTING ask-first", /ask first/i.test(contrib));
 check("CONTRIBUTING PR-only", /pull request only/i.test(contrib));
 check("CONTRIBUTING moelzy merges", /moelzy merges/i.test(contrib));
-check("README US$19", readme.includes("US$19"));
+check("README A$20/month", readme.includes("A$20/month"));
 check("README local/offline", /local/i.test(readme) && /offline/i.test(readme));
 
 /* ---- page structure ---- */
-["<!DOCTYPE html>", 'name="viewport"', "Xgo JSON Formatter", "v1000.0", "US$19"].forEach(s =>
+["<!DOCTYPE html>", 'name="viewport"', "Xgo JSON Formatter", "v1000.0", "A$20/month"].forEach(s =>
   check("html contains " + s, html.includes(s)));
 check("left rail", html.includes('class="rail"'));
 check("rail scrolls", /\.rail\{[^}]*overflow-y:auto/.test(html));
@@ -44,7 +44,8 @@ check("never leaves device", /never leaves your device/i.test(html));
 check("honest limits section", /honest limits/i.test(html));
 check("no external scripts", !/<script[^>]+src=/i.test(html));
 check("no external stylesheets", !/<link[^>]+stylesheet/i.test(html));
-check("no http references", !/https?:\/\//.test(html));
+check("subscription-only Stripe+PayPal buttons present", html.includes('id="xgo-subscribe"') && html.includes('Subscribe with Stripe — A$20/month') && html.includes('Subscribe with PayPal — A$20/month') && !html.includes('Buy Now') && readme.includes('Subscribe with Stripe — A$20/month') && readme.includes('Subscribe with PayPal — A$20/month'));
+check("no http references (Stripe/PayPal subscription allowlisted)", !/https?:\/\//.test(html.replace(/https:\/\/(?:buy\.stripe\.com|checkout\.stripe\.com|www\.paypal\.com)\/[^\s\"'<]+/g,'')));
 check("no fetch/XHR", !/fetch\(|XMLHttpRequest|WebSocket/.test(html));
 check("no eval in page", !/\beval\(/.test(html));
 
